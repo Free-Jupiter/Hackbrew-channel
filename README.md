@@ -8,7 +8,7 @@ A custom novelty Homebrew Channel forwarder WAD for the **Nintendo Wii** featuri
 * **Matching Icon & Banner:** Both the Wii Menu tile and full-screen banner use the flipped logo and custom markup
 
 ## Installation
-1. Download `Hackbrew Channel - X9LW.wad` from the [Releases](../../releases) page.
+1. Download `Hackbrew Channel - X9LW (2).wad` from the [Releases](../../releases) page.
 2. Place the `.wad` file inside the `wad` folder on your FAT32 SD card or USB drive.
 3. Install it using **YAWM ModMii Edition** or **Wii Mod Lite**.
 
