@@ -1,6 +1,6 @@
 # Hackbrew Channel (Wii Forwarder)
 
-A custom novelty Homebrew Channel forwarder WAD for the **Nintendo Wii** featuring upside-down waves and bubbles with right-side-up text and custom `"HACK"` markup on both the Wii Menu icon and full-screen banner.
+A custom novelty Homebrew Channel forwarder WAD for the **Nintendo Wii** featuring upside-down waves and bubbles with right-side-up text and very subtle custom `"HACK"` markup on both the Wii Menu icon and full-screen banner.
 
 ## Features
 * **Title ID:** `X9LW`
