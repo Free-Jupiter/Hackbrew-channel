@@ -15,8 +15,10 @@ A custom novelty Homebrew Channel forwarder WAD for the **Nintendo Wii** featuri
 ## Compatibility & Safety
 * **Original Wii ONLY:** Do **not** install this WAD on a Wii U (`vWii`), as it is built strictly for standard Wii consoles.
 * **Brick Protection:** Ensure you have **Priiloader** or **BootMii** installed before installing any custom WAD.
-* **This .WAD has been tested and works on an WII. i have not tested it on a VWII or DOLPHIN EMU.
+* **Compatibility:** tested and works on an WII and Dolphin if you already have the open source hb channel. i have not tested it on a VWII.
 
 ## Credits
-* Built with **CustomizeMii** using `cmyksoda`'s `UHBC` (`hbc-upside-down`) WAD as a base.
+* Built with **CustomizeMii** using `cmyksoda`'s `UHBC` (`hbc-upside-down`) WAD as a base
+*
+* Yes, the person on GBA temp "Jupiter-Is-A-wii" is me.
 
